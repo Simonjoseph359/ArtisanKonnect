@@ -91,13 +91,13 @@ export default function ArtisanPublicProfile() {
       </div>
 
       <JobRequestModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        artisanId={artisan.uid}
-        artisanName={artisan.fullName}
-        clientId="user_456"
-        clientName="Ngozi Eze"
-      />
+  isOpen={isModalOpen}
+  onClose={() => setIsModalOpen(false)}
+  artisanId={artisan.uid}
+  artisanName={artisan.fullName ?? "Artisan"}
+  clientId="user_456"
+  clientName="Ngozi Eze"
+/>
     </div>
   );
 }
