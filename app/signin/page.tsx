@@ -216,7 +216,7 @@ export default function SignIn() {
               </div>
 
               <Link
-                href="#"
+                href="/auth/forgot-password"
                 style={{ color: Theme.primaryColor }}
                 className="text-sm font-medium hover:underline"
               >
